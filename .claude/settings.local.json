@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run *)",
+      "Bash(npx vite *)",
+      "Bash(npm install *)",
+      "Bash(npx playwright *)",
+      "Bash(node shot.mjs)",
+      "Bash(rm -f shot.mjs)",
+      "Bash(rm -rf shots dist)",
+      "Bash(npm uninstall *)",
+      "PowerShell(Get-Process *)",
+      "Bash(awk '{printf \"%8.0f KB  %s\\\\n\", $5/1024, $9}')",
+      "Bash(awk '{printf \"%8.0f KB  %s\\\\n\", $1/1024, $2}')",
+      "Bash(node probe.mjs)",
+      "Bash(node optimize.mjs)",
+      "Bash(awk '{print $1}')",
+      "Bash(grep -v \"^$\")",
+      "Bash(awk '{print $NF}')",
+      "Bash(grep -v \"^\\\\.$\\\\|^\\\\.\\\\.$\")",
+      "Bash(set -e)",
+      "Bash(mkdir -p garbage/src garbage/public/images)",
+      "Bash(mv src/assets garbage/src/assets)",
+      "Bash(mkdir -p src/assets/firstkiss src/assets/FirstTimeISawYou)",
+      "Bash(mv garbage/src/assets/firstkiss/firstkissimge1.webp src/assets/firstkiss/)",
+      "Bash(npx --yes vercel whoami)"
+    ]
+  }
+}

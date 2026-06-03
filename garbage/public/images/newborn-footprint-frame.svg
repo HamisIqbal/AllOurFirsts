@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FBEFD9"/>
+      <stop offset="1" stop-color="#F3DFB8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#g)"/>
+  <circle cx="640" cy="120" r="150" fill="#ffffff" opacity="0.18"/>
+  <circle cx="140" cy="500" r="120" fill="#D9A441" opacity="0.12"/>
+  <g transform="translate(300,170) scale(2)" fill="#D9A441" stroke="#D9A441" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M42 58c-3-6-2-16 5-16s8 10 5 16c-2 4-8 4-10 0z"/><circle cx="40" cy="46" r="2"/><circle cx="46" cy="44" r="2"/><circle cx="52" cy="46" r="2"/>
+  </g>
+  <text x="400" y="500" text-anchor="middle" font-family="Georgia, serif" font-size="34" fill="#4A403A">Newborn Footprint Frame</text>
+  <text x="400" y="535" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="16" letter-spacing="2" fill="#6B5F57">REPLACE WITH YOUR PHOTO</text>
+</svg>

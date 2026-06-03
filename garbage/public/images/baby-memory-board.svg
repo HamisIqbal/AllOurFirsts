@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E7EDE4"/>
+      <stop offset="1" stop-color="#CFDDCB"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#g)"/>
+  <circle cx="640" cy="120" r="150" fill="#ffffff" opacity="0.18"/>
+  <circle cx="140" cy="500" r="120" fill="#8FA68A" opacity="0.12"/>
+  <g transform="translate(300,170) scale(2)" fill="#8FA68A" stroke="#8FA68A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="30" y="30" width="40" height="44" rx="3"/><path d="M38 42h24M38 52h24M38 62h16"/>
+  </g>
+  <text x="400" y="500" text-anchor="middle" font-family="Georgia, serif" font-size="34" fill="#4A403A">Baby Memory Board</text>
+  <text x="400" y="535" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="16" letter-spacing="2" fill="#6B5F57">REPLACE WITH YOUR PHOTO</text>
+</svg>

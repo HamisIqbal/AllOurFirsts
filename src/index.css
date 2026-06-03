@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-cream text-cocoa font-body antialiased;
+  }
+
+  /* Display headings default to the serif */
+  h1,
+  h2,
+  h3 {
+    @apply font-display;
+  }
+}
+
+@layer components {
+  /* Reusable button styles */
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-clay px-6 py-3
+      font-semibold text-ivory shadow-soft transition-all duration-300
+      hover:bg-clay-dark hover:shadow-lift focus:outline-none focus-visible:ring-2
+      focus-visible:ring-clay focus-visible:ring-offset-2 focus-visible:ring-offset-cream;
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-clay/40
+      bg-transparent px-6 py-3 font-semibold text-clay transition-all duration-300
+      hover:border-clay hover:bg-clay/5 focus:outline-none;
+  }
+
+  /* Section wrapper keeps consistent horizontal padding + max width */
+  .section-wrap {
+    @apply mx-auto w-full max-w-6xl px-5 sm:px-8;
+  }
+}
+
+/* Soft grain / texture overlay class used on the hero */
+.grain {
+  background-image: radial-gradient(
+      circle at 20% 20%,
+      rgba(201, 123, 99, 0.12),
+      transparent 45%
+    ),
+    radial-gradient(circle at 80% 0%, rgba(143, 166, 138, 0.14), transparent 40%),
+    radial-gradient(circle at 50% 100%, rgba(232, 201, 190, 0.25), transparent 55%);
+}
