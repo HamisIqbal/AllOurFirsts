@@ -46,7 +46,7 @@ export const products = [
     category: "Firsts",
     images: [
       "/images/first-time-i-saw-you-1.webp",
-      "/images/first-time-i-saw-you-2.webp",
+      "/images/first-date-1.webp",
       "/images/first-time-i-saw-you-3.webp",
     ],
     etsyUrl: "https://www.etsy.com/",
@@ -74,7 +74,7 @@ export const products = [
     category: "Firsts",
     images: [
       "/images/first-kiss-1.webp",
-      "/images/first-kiss-2.webp",
+      "/images/first-date-2.webp",
       "/images/first-kiss-3.webp",
     ],
     etsyUrl: "https://www.etsy.com/",
@@ -87,7 +87,7 @@ export const products = [
       "“Three words that sat on the tip of my tongue for weeks. Saying them out loud was terrifying, but hearing you say them back was home.”",
     category: "Firsts",
     images: [
-      "/images/first-i-love-you-1.webp",
+      "/images/engagement-1.webp",
       "/images/first-i-love-you-2.webp",
       "/images/first-i-love-you-3.webp",
     ],
@@ -101,8 +101,8 @@ export const products = [
       "“We didn't walk away. We stayed, we listened, and we figured it out. That's when I knew this was real.”",
     category: "Real Moments",
     images: [
-      "/images/first-argument-1.webp",
-      "/images/first-argument-2.webp",
+      "/images/anniversary-1.webp",
+      "/images/first-kiss-1.webp",
       "/images/first-argument-3.webp",
     ],
     etsyUrl: "https://www.etsy.com/",
@@ -115,7 +115,7 @@ export const products = [
       "“Miles and time zones couldn't change a thing. Counting down the days until we don't have to say goodbye at airports anymore.”",
     category: "Real Moments",
     images: [
-      "/images/long-distance-1.webp",
+      "/images/engagement-1.webp",
       "/images/long-distance-2.webp",
       "/images/long-distance-3.webp",
     ],
@@ -130,7 +130,7 @@ export const products = [
     category: "Real Moments",
     images: [
       "/images/reconnection-1.webp",
-      "/images/reconnection-2.webp",
+      "/images/first-i-love-you-2.webp",
       "/images/reconnection-3.webp",
     ],
     etsyUrl: "https://www.etsy.com/",
@@ -143,8 +143,8 @@ export const products = [
       "“Cardboard boxes, takeout on the floor, and fighting over closet space. It's chaotic, it's messy, but it's finally our home.”",
     category: "Milestones",
     images: [
-      "/images/moving-in-1.webp",
-      "/images/moving-in-2.webp",
+      "/images/first-date-1.webp",
+      "/images/first-i-love-you-2.webp",
       "/images/moving-in-3.webp",
     ],
     etsyUrl: "https://www.etsy.com/",
